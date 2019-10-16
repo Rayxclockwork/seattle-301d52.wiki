@@ -3,3 +3,12 @@ box-sizing: border-box
     Will keep borders within box width instead of adding to it
 
 forEach can do something to each value in an array, but will not change the original array (used in place of for loop)
+
+
+Handlebars: templating library (script tag in HTML like chart.js or jQuery)
+{{variables}}
+
+If there is HTML in your variable, use {{{variable}}}
+(refer to class 03 demo code)
+
+Flexbox! So much better than floats
