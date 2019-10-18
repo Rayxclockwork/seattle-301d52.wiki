@@ -12,3 +12,11 @@ If there is HTML in your variable, use {{{variable}}}
 (refer to class 03 demo code)
 
 Flexbox! So much better than floats
+
+
+.centeredWords {
+ display: flex;
+ flex-direction: column;
+ justify-content: center;
+ align-items: center;
+}
