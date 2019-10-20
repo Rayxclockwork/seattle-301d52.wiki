@@ -11,3 +11,6 @@ In today's world of so many devices and all different sizes at that, responsive 
 }
 https://learn.shayhowe.com/advanced-html-css/responsive-web-design/
 
+
+Floats are an important, albeit frustrating, CSS property that allow for positioning elements on a page nicely 
+Alternatively you can also use a grid system (or Flexbox, but that comes later)
